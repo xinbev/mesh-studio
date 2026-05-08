@@ -1,0 +1,19 @@
+fastapi>=0.110.0
+uvicorn>=0.27.0
+python-multipart>=0.0.9
+sqlalchemy>=2.0.0
+python-jose>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.0
+requests>=2.31.0
+pillow>=10.0.0
+numpy>=1.24.0
+oss2>=2.18.0
+tortoise-orm>=0.20.0
+
+# Optional 3D generation/runtime dependencies used by server/gradio_app2.py.
+# Install these only if you enable the image-to-3D pipeline locally.
+gradio>=4.0.0
+ray>=2.9.0
+rembg>=2.0.0
+torch>=2.0.0
